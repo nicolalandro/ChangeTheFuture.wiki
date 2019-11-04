@@ -26,4 +26,4 @@
 * back_end:
   * create django api app
   * create database table
-  *  
+  * add Admin
