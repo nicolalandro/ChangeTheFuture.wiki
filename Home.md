@@ -9,6 +9,11 @@
     * test api
     * Admin per vari oggetti Game*
     * Game Creation innesca GameFragment creation automaticamente? O aggiungiamo a GameFragment solo i fragmet scoperti dagli utenti?
+    * accesso solo se Admin
+  * serve_front_end
+    * login
+    * registrazione
+    * registrazione social 
 * front_end:
   * test
   * pagina My Games
@@ -26,7 +31,8 @@
   * create database table
   * add Admin
 
-## 2019 - 06 - 11 (2 hours)
+## 2019 - 06 - 11 (3 hours)
+* heroku deploy configurato con bottone
 * front_end:
   * simple game ui
   * vue config per build usando base_url /static
