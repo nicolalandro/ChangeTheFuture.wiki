@@ -36,6 +36,7 @@
 * front_end:
   * simple game ui
   * vue config per build usando base_url /static
+  * visualizzazioni base delle tre viste
 * back_end:
   * graphene per api graphql
   * sistemato admin
