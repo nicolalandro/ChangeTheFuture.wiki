@@ -31,7 +31,7 @@
   * create database table
   * add Admin
 
-## 2019 - 06 - 11 (3 hours)
+## 2019 - 06 - 11 (4 hours)
 * heroku deploy configurato con bottone
 * front_end:
   * simple game ui
