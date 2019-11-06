@@ -9,13 +9,11 @@
     * test api
     * Admin per vari oggetti Game*
     * Game Creation innesca GameFragment creation automaticamente? O aggiungiamo a GameFragment solo i fragmet scoperti dagli utenti?
-    * API GraphQL ([es](https://gitlab.com/nicolalandro/django_graphql_study/tree/master))
-  * UI servver
-    * create app ui
-    * servire assets
 * front_end:
   * test
-  * webpack compila negli assets di django
+  * pagina My Games
+  * pagina New Game
+  * pagina Game
 
 ## 2019 - 04 - 11 (2 hours)
 * create repo
@@ -27,3 +25,13 @@
   * create django api app
   * create database table
   * add Admin
+
+## 2019 - 06 - 11 (2 hours)
+* front_end:
+  * simple game ui
+  * vue config per build usando base_url /static
+* back_end:
+  * graphene per api graphql
+  * sistemato admin
+  * creata app server_front_end
+  * creato task manage.py built_vue per effettuare la build correttamente e copiare i file del front_end nelle cartelle corrette
