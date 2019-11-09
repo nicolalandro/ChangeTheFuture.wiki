@@ -10,6 +10,9 @@
     * Admin per vari oggetti Game*
     * Game Creation innesca GameFragment creation automaticamente? O aggiungiamo a GameFragment solo i fragmet scoperti dagli utenti?
     * accesso solo se Admin
+    * api post funziona solo se loggato
+    * api get funziona solo se admin
+    * task build_vue pulisce i js e i css
   * serve_front_end
     * login
     * registrazione
