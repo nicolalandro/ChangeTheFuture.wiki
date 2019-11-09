@@ -20,16 +20,13 @@
   * pagina New Game
   * pagina Game
 
-## 2019 - 04 - 11 (2 hours)
-* create repo
+## 2019 - 09 - 11 (2 hours)
 * back_end:
-  * create django project
+  * settings
+  * compile vue app
 * front_end:
-  * create vue project
-* back_end:
-  * create django api app
-  * create database table
-  * add Admin
+  * settaggi proxy per app vue, può usare django per la rotta api
+  * usato axios per chiamata api all games
 
 ## 2019 - 06 - 11 (4 hours)
 * heroku deploy configurato con bottone
@@ -42,3 +39,14 @@
   * sistemato admin
   * creata app server_front_end
   * creato task manage.py built_vue per effettuare la build correttamente e copiare i file del front_end nelle cartelle corrette
+
+## 2019 - 04 - 11 (2 hours)
+* create repo
+* back_end:
+  * create django project
+* front_end:
+  * create vue project
+* back_end:
+  * create django api app
+  * create database table
+  * add Admin
