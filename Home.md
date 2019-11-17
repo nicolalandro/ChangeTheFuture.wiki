@@ -23,6 +23,11 @@
   * pagina New Game
   * pagina Game
 
+## 2019 - 17 - 11 (40 minutes)
+* aggiornato Readme.md
+* front_end:
+  * GameList evento error
+  * vue object gestisce mostrando un messaggio
 ## 2019 - 09 - 11 (2 hours)
 * back_end:
   * settings
